@@ -1,0 +1,436 @@
+{
+  "title": "Offline Free Fire Item Database & Developer API",
+  "patch": "OB56",
+  "updated_at": "2026-12-29T06:47:53Z",
+  "total_items": 35321,
+  "total_with_icons": 35078,
+  "total_categories": 59,
+  "total_id_shards": 186,
+  "binary_format": "FFDB-v1 (42B header + SHA-256 + gzip payload)",
+  "binary_bytes": 432611,
+  "json_bytes": 7630768,
+  "payload_sha256": "62b04d6f64e41f0e51775b39b4702b9df58a61c4948c8900b6e1014dde1fed33",
+  "endpoints": {
+    "meta": "/api/v1/meta.json",
+    "binary_catalog": "/api/v1/catalog.bin",
+    "all_items": "/api/v1/items.json",
+    "category_template": "/api/v1/categories/{bucket}.json",
+    "id_prefix_template": "/api/v1/by-prefix/{first4digits}.json",
+    "openapi": "/api/v1/openapi.json"
+  },
+  "categories": [
+    {
+      "key": "bundles_and_crates",
+      "label": "Bundles & Crates",
+      "count": 11845,
+      "endpoint": "/api/v1/categories/bundles_and_crates.json",
+      "bytes": 2763901
+    },
+    {
+      "key": "tokens_and_currencies",
+      "label": "Tokens & Currencies",
+      "count": 4257,
+      "endpoint": "/api/v1/categories/tokens_and_currencies.json",
+      "bytes": 1014942
+    },
+    {
+      "key": "collection_weapon_skin",
+      "label": "Weapon Skins",
+      "count": 3284,
+      "endpoint": "/api/v1/categories/collection_weapon_skin.json",
+      "bytes": 650606
+    },
+    {
+      "key": "dress_head_hair_hat",
+      "label": "Head, Hair & Hats",
+      "count": 2726,
+      "endpoint": "/api/v1/categories/dress_head_hair_hat.json",
+      "bytes": 541660
+    },
+    {
+      "key": "dress_top_shirt",
+      "label": "Tops & Shirts",
+      "count": 2521,
+      "endpoint": "/api/v1/categories/dress_top_shirt.json",
+      "bytes": 486154
+    },
+    {
+      "key": "dress_bottom_pants",
+      "label": "Bottoms & Pants",
+      "count": 1897,
+      "endpoint": "/api/v1/categories/dress_bottom_pants.json",
+      "bytes": 378823
+    },
+    {
+      "key": "dress_shoes",
+      "label": "Shoes",
+      "count": 1802,
+      "endpoint": "/api/v1/categories/dress_shoes.json",
+      "bytes": 345464
+    },
+    {
+      "key": "collection_avatar_headpic",
+      "label": "Avatars",
+      "count": 1097,
+      "endpoint": "/api/v1/categories/collection_avatar_headpic.json",
+      "bytes": 217097
+    },
+    {
+      "key": "collection_banner",
+      "label": "Banners",
+      "count": 1060,
+      "endpoint": "/api/v1/categories/collection_banner.json",
+      "bytes": 203555
+    },
+    {
+      "key": "collection_super_emote",
+      "label": "Super Emotes",
+      "count": 559,
+      "endpoint": "/api/v1/categories/collection_super_emote.json",
+      "bytes": 125379
+    },
+    {
+      "key": "collection_emote",
+      "label": "Emotes",
+      "count": 525,
+      "endpoint": "/api/v1/categories/collection_emote.json",
+      "bytes": 97350
+    },
+    {
+      "key": "collection_backpack",
+      "label": "Backpacks",
+      "count": 509,
+      "endpoint": "/api/v1/categories/collection_backpack.json",
+      "bytes": 100819
+    },
+    {
+      "key": "dress_mask_facepaint",
+      "label": "Masks & Facepaint",
+      "count": 407,
+      "endpoint": "/api/v1/categories/dress_mask_facepaint.json",
+      "bytes": 83284
+    },
+    {
+      "key": "collection_lootbox",
+      "label": "Loot Boxes",
+      "count": 385,
+      "endpoint": "/api/v1/categories/collection_lootbox.json",
+      "bytes": 76020
+    },
+    {
+      "key": "collection_skyboard",
+      "label": "Skyboards",
+      "count": 377,
+      "endpoint": "/api/v1/categories/collection_skyboard.json",
+      "bytes": 74698
+    },
+    {
+      "key": "pets_and_pet_skins",
+      "label": "Pets & Pet Skins",
+      "count": 341,
+      "endpoint": "/api/v1/categories/pets_and_pet_skins.json",
+      "bytes": 82759
+    },
+    {
+      "key": "collection_vehicle_skin",
+      "label": "Vehicle Skins",
+      "count": 337,
+      "endpoint": "/api/v1/categories/collection_vehicle_skin.json",
+      "bytes": 68366
+    },
+    {
+      "key": "collection_parachute",
+      "label": "Parachutes",
+      "count": 280,
+      "endpoint": "/api/v1/categories/collection_parachute.json",
+      "bytes": 55717
+    },
+    {
+      "key": "collection_transformer_evo",
+      "label": "Evo & Transformers",
+      "count": 182,
+      "endpoint": "/api/v1/categories/collection_transformer_evo.json",
+      "bytes": 41857
+    },
+    {
+      "key": "collection_motion_medkit",
+      "label": "Medkit Motions",
+      "count": 119,
+      "endpoint": "/api/v1/categories/collection_motion_medkit.json",
+      "bytes": 30652
+    },
+    {
+      "key": "other_ep_badge_frame",
+      "label": "EP Badge Frames",
+      "count": 98,
+      "endpoint": "/api/v1/categories/other_ep_badge_frame.json",
+      "bytes": 28272
+    },
+    {
+      "key": "characters",
+      "label": "Characters",
+      "count": 90,
+      "endpoint": "/api/v1/categories/characters.json",
+      "bytes": 21571
+    },
+    {
+      "key": "collection_group_anim",
+      "label": "Group Animations",
+      "count": 71,
+      "endpoint": "/api/v1/categories/collection_group_anim.json",
+      "bytes": 20591
+    },
+    {
+      "key": "spark_pet_items",
+      "label": "Spark Pet Items",
+      "count": 65,
+      "endpoint": "/api/v1/categories/spark_pet_items.json",
+      "bytes": 12991
+    },
+    {
+      "key": "collection_pin",
+      "label": "Pins",
+      "count": 62,
+      "endpoint": "/api/v1/categories/collection_pin.json",
+      "bytes": 11612
+    },
+    {
+      "key": "collection_col_29",
+      "label": "Collection Col 29",
+      "count": 59,
+      "endpoint": "/api/v1/categories/collection_col_29.json",
+      "bytes": 12033
+    },
+    {
+      "key": "collection_col_28",
+      "label": "Collection Col 28",
+      "count": 58,
+      "endpoint": "/api/v1/categories/collection_col_28.json",
+      "bytes": 11442
+    },
+    {
+      "key": "vfx_and_skill_effects",
+      "label": "Skill VFX",
+      "count": 54,
+      "endpoint": "/api/v1/categories/vfx_and_skill_effects.json",
+      "bytes": 16226
+    },
+    {
+      "key": "collection_flight_arrival",
+      "label": "Flight Arrivals",
+      "count": 35,
+      "endpoint": "/api/v1/categories/collection_flight_arrival.json",
+      "bytes": 7085
+    },
+    {
+      "key": "collection_col_26",
+      "label": "Collection Col 26",
+      "count": 35,
+      "endpoint": "/api/v1/categories/collection_col_26.json",
+      "bytes": 7211
+    },
+    {
+      "key": "other_loadout",
+      "label": "Loadout",
+      "count": 28,
+      "endpoint": "/api/v1/categories/other_loadout.json",
+      "bytes": 7229
+    },
+    {
+      "key": "collection_finish_move",
+      "label": "Finish Moves",
+      "count": 16,
+      "endpoint": "/api/v1/categories/collection_finish_move.json",
+      "bytes": 3363
+    },
+    {
+      "key": "collection_title",
+      "label": "Titles",
+      "count": 15,
+      "endpoint": "/api/v1/categories/collection_title.json",
+      "bytes": 2945
+    },
+    {
+      "key": "other_roomcard",
+      "label": "Room Cards",
+      "count": 13,
+      "endpoint": "/api/v1/categories/other_roomcard.json",
+      "bytes": 3613
+    },
+    {
+      "key": "collection_motion_rescue",
+      "label": "Collection Motion Rescue",
+      "count": 13,
+      "endpoint": "/api/v1/categories/collection_motion_rescue.json",
+      "bytes": 3715
+    },
+    {
+      "key": "collection_col_25",
+      "label": "Collection Col 25",
+      "count": 13,
+      "endpoint": "/api/v1/categories/collection_col_25.json",
+      "bytes": 2671
+    },
+    {
+      "key": "collection_col_30",
+      "label": "Collection Col 30",
+      "count": 11,
+      "endpoint": "/api/v1/categories/collection_col_30.json",
+      "bytes": 2058
+    },
+    {
+      "key": "hyperbooks",
+      "label": "Hyperbooks",
+      "count": 11,
+      "endpoint": "/api/v1/categories/hyperbooks.json",
+      "bytes": 2549
+    },
+    {
+      "key": "other_boost_card",
+      "label": "Other Boost Card",
+      "count": 9,
+      "endpoint": "/api/v1/categories/other_boost_card.json",
+      "bytes": 1930
+    },
+    {
+      "key": "other_internal_misc",
+      "label": "Other Internal Misc",
+      "count": 7,
+      "endpoint": "/api/v1/categories/other_internal_misc.json",
+      "bytes": 1366
+    },
+    {
+      "key": "other_other",
+      "label": "Other Other",
+      "count": 5,
+      "endpoint": "/api/v1/categories/other_other.json",
+      "bytes": 866
+    },
+    {
+      "key": "collection_motion_falling",
+      "label": "Collection Motion Falling",
+      "count": 5,
+      "endpoint": "/api/v1/categories/collection_motion_falling.json",
+      "bytes": 1335
+    },
+    {
+      "key": "collection_final_shot",
+      "label": "Collection Final Shot",
+      "count": 5,
+      "endpoint": "/api/v1/categories/collection_final_shot.json",
+      "bytes": 1301
+    },
+    {
+      "key": "dress_other_clothes",
+      "label": "Dress Other Clothes",
+      "count": 4,
+      "endpoint": "/api/v1/categories/dress_other_clothes.json",
+      "bytes": 777
+    },
+    {
+      "key": "collection_quick_message",
+      "label": "Collection Quick Message",
+      "count": 4,
+      "endpoint": "/api/v1/categories/collection_quick_message.json",
+      "bytes": 1187
+    },
+    {
+      "key": "other_chat_emoji",
+      "label": "Other Chat Emoji",
+      "count": 4,
+      "endpoint": "/api/v1/categories/other_chat_emoji.json",
+      "bytes": 797
+    },
+    {
+      "key": "collection_col_24",
+      "label": "Collection Col 24",
+      "count": 3,
+      "endpoint": "/api/v1/categories/collection_col_24.json",
+      "bytes": 627
+    },
+    {
+      "key": "other_system_misc",
+      "label": "Other System Misc",
+      "count": 3,
+      "endpoint": "/api/v1/categories/other_system_misc.json",
+      "bytes": 763
+    },
+    {
+      "key": "collection_col_99",
+      "label": "Collection Col 99",
+      "count": 2,
+      "endpoint": "/api/v1/categories/collection_col_99.json",
+      "bytes": 462
+    },
+    {
+      "key": "collection_col_33",
+      "label": "Collection Col 33",
+      "count": 2,
+      "endpoint": "/api/v1/categories/collection_col_33.json",
+      "bytes": 596
+    },
+    {
+      "key": "collection_col_31",
+      "label": "Collection Col 31",
+      "count": 2,
+      "endpoint": "/api/v1/categories/collection_col_31.json",
+      "bytes": 532
+    },
+    {
+      "key": "collection_col_32",
+      "label": "Collection Col 32",
+      "count": 2,
+      "endpoint": "/api/v1/categories/collection_col_32.json",
+      "bytes": 471
+    },
+    {
+      "key": "collection_none",
+      "label": "Collection None",
+      "count": 1,
+      "endpoint": "/api/v1/categories/collection_none.json",
+      "bytes": 187
+    },
+    {
+      "key": "dress_full_suit",
+      "label": "Dress Full Suit",
+      "count": 1,
+      "endpoint": "/api/v1/categories/dress_full_suit.json",
+      "bytes": 189
+    },
+    {
+      "key": "other_rank_icon_br",
+      "label": "Other Rank Icon Br",
+      "count": 1,
+      "endpoint": "/api/v1/categories/other_rank_icon_br.json",
+      "bytes": 189
+    },
+    {
+      "key": "other_rank_icon_cs",
+      "label": "Other Rank Icon Cs",
+      "count": 1,
+      "endpoint": "/api/v1/categories/other_rank_icon_cs.json",
+      "bytes": 195
+    },
+    {
+      "key": "collection_col_27",
+      "label": "Collection Col 27",
+      "count": 1,
+      "endpoint": "/api/v1/categories/collection_col_27.json",
+      "bytes": 239
+    },
+    {
+      "key": "other_relationship_prop",
+      "label": "Other Relationship Prop",
+      "count": 1,
+      "endpoint": "/api/v1/categories/other_relationship_prop.json",
+      "bytes": 252
+    },
+    {
+      "key": "other_booyahpass_exp",
+      "label": "Other Booyahpass Exp",
+      "count": 1,
+      "endpoint": "/api/v1/categories/other_booyahpass_exp.json",
+      "bytes": 285
+    }
+  ]
+}

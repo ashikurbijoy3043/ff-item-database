@@ -1,0 +1,46 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Offline Free Fire Item Database API",
+    "version": "OB56",
+    "description": "Sanitized FFDB binary & JSON catalog backed by a private Cloudflare Edge Icon & Security Gateway."
+  },
+  "paths": {
+    "/v1/icon/{id}.png": {
+      "get": {
+        "summary": "Edge-cached binary PNG icon stream by Item ID (upstream CDN hidden server-side)",
+        "responses": {
+          "200": {
+            "description": "Binary PNG stream",
+            "content": {
+              "image/png": {}
+            }
+          }
+        }
+      }
+    },
+    "/v1/item/{id}": {
+      "get": {
+        "summary": "Item metadata (JSON or binary) with HMAC-SHA256 & rate limiting",
+        "responses": {
+          "200": {
+            "description": "Item payload"
+          }
+        }
+      }
+    },
+    "/v1/catalog.bin": {
+      "get": {
+        "summary": "FFDB v1 binary catalog stream with SHA-256 integrity header",
+        "responses": {
+          "200": {
+            "description": "Binary FFDB stream",
+            "content": {
+              "application/octet-stream": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}
